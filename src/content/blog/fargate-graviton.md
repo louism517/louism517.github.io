@@ -1,6 +1,5 @@
 ---
-layout: post
-title:  "Running Applications on Fargate Graviton2"
+title: "Running Applications on Fargate Graviton2"
 date:   2022-11-20 10:00:20 +0000
 image:  '/images/fargate.png'
 description: "I recently discovered just how easy it is to compile and run applications for Graviton 2 chips on AWS Fargate..."

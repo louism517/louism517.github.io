@@ -1,6 +1,5 @@
 ---
-layout: post
-title:  "Go Lambda provided.al2 runtime with multiple binaries"
+title: "Go Lambda provided.al2 runtime with multiple binaries"
 date:   2023-11-10 10:00:20 +0000
 image:  '/images/lambda-logo.png'
 description: "How to migrate to the provided.al2 runtime, whilst retaining support for multiple binaries."
@@ -25,7 +24,7 @@ Regardless of the merits of the approach, it is a fact that the provided.al2 run
 found this article then maybe you too are staring down the barrel of splitting hundreds of Lambda functions into multiple
 packages. If so, read on, it may save you some effort...
 
-### The Problem
+## The Problem
 
 So what even _is_ the problem with multi-binary packages on `provided.al2`? 
 The issue is that the runtime requires a single executable, which _must_ be called `bootstrap`. If you need to support 
@@ -55,7 +54,7 @@ to build-chains and to the code itself.
 
 Well good news - there _is_ an easier way.
 
-### A Solution
+## A Solution
 
 The solution is to use a _shim_. A shim is a small piece of code that is used to bootstrap a larger piece of code.
 
@@ -123,7 +122,7 @@ And your build command:
 $ GOARCH=arm64 go build -tags lambda.norpc -o bin/handle_it
 ```
 
-### The Caveat
+## The Caveat
 
 Of course, there is no such thing as a free lunch. The spawning of a shell process will add precious milliseconds to your
 function invocation time. If you have a high-traffic application, or one which is sensitive to latency, then this may 

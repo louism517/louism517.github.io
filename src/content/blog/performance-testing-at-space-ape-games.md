@@ -1,6 +1,5 @@
 ---
-layout: post
-title:  "Performance Testing at Space Ape Games"
+title: "Performance Testing at Space Ape Games"
 date:   2024-03-05 10:00:20 +0000
 image:  '/images/performance-testing.webp'
 description: "How we implemented mobile performance testing at Space Ape Games"

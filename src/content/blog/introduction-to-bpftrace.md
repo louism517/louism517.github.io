@@ -1,6 +1,5 @@
 ---
-layout: post
-title:  "A Brief Introduction to bpftrace"
+title: "A Brief Introduction to bpftrace"
 date:   2025-05-20 20:00:20 +0000
 image:  '/images/ebpf-logo.webp'
 description: "A simple initiation into the powers of eBPF"
@@ -13,7 +12,7 @@ Solaris, we'd scoff, is far superior an Operating System to Linux. When asked wh
 
 Then along came Oracle. They acquired Sun Microsystems, closed-sourced Solaris, ratcheted up licensing fees and laid off most of Sun's talent. Within a few short years, they had [killed Solaris](https://bcantrill.dtrace.org/2017/09/04/the-sudden-death-and-eternal-life-of-solaris/), leaving Linux to pick through the bones.
 
-![Solaris Logo](images/solaris-logo.png){:width="100%"}
+![Solaris Logo](/images/solaris-logo.png)
 
 Linux got Zones, in a big way. They eventually called it Docker and used it to revolutionise the way we deliver software.
 
@@ -67,7 +66,7 @@ $ objtool -T /bin/bash | grep readline
 
 A `bpftrace` probe which matches the `readline` symbol is constructed like this:
 
-![Probe Anatomy](images/probe-anatomy.png){:width="100%"}
+![Probe Anatomy](/images/probe-anatomy.png)
 
 And we can use that probe in a bpftrace program like:
 
@@ -89,7 +88,7 @@ With `uprobes` we get access to the _actual arguments that the function was call
 
 Now, if we run that bpftrace command in one terminal session, and then hit return a couple of times in another, we should see some output like this:
 
-![Bpftrace Uprobe](/images/bpftrace-uprobe.png){:width="100%" }
+![Bpftrace Uprobe](/images/bpftrace-uprobe.png)
 
 This is, of course, our prompt (the ever pliable PS1), which is nice...but not quite what we are looking for. We're building a key-logger, remember? We need to see the text that the user _entered_ in response to the prompt. We need the _return value_ of `readline`, and for that we need a slightly different breed of `uprobe`, a `uretprobe`.
 
@@ -103,7 +102,7 @@ Notice too that there is a slight change to the `printf` statement, we are now p
 
 If we run _this_ command in one terminal, and enter some commands in another we should see this:
 
-![Bpftrace Uretprobe](/images/bpftrace-uretprobe.png){:width="100%" }
+![Bpftrace Uretprobe](/images/bpftrace-uretprobe.png)
 
 There - we are logging every bash command that any user across our system executes!
 

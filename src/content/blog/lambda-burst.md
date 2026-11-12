@@ -1,6 +1,5 @@
 ---
-layout: post
-title:  "Bursting to Lambda"
+title: "Bursting to Lambda"
 date:   2021-03-20 10:00:20 +0000
 image:  '/images/burst.webp'
 description: An attempt to use AWS Lambdas to soak up spikes in traffic...

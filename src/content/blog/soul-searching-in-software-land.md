@@ -1,6 +1,5 @@
 ---
-layout: post
-title:  "Soul Searching in Software Land  "
+title: "Soul Searching in Software Land"
 date:   2026-03-10 20:00:20 +0000
 image:  '/images/soul-searching-software-land.png'
 description: "Soul Searching in Software Land"
@@ -17,7 +16,7 @@ There is another school of thought: that before long LLMs will be able to develo
 
 I wanted to take an unbiased look at both opinions. But then I found I couldn't do that, so here is a biased one instead.
 
-### The Case for Software Engineering
+## The Case for Software Engineering
 
 A brittle codebase is a brittle codebase. Its brittleness will cause problems, regardless of who is working on it.
 
@@ -37,7 +36,7 @@ The Strategic Programmer on the other hand, like the proverbial tortoise, makes 
 
 This graph is reproduced from the book:
 
-![Tactical vs Strategic Programmer](/images/Tactical-vs-Strategic.png){:width="80%" }
+![Tactical vs Strategic Programmer](/images/Tactical-vs-Strategic.png)
 
 The Tactical Programmer makes rapid progress initially, but soon gets mired down in complexity. The Strategic Programmer is slower to begin with, but over time is able to add features more quickly. Mr Ousterhout estimates the crossover point to be about 18 months.
 
@@ -47,7 +46,7 @@ A case in point: as I'm typing this I'm having Claude generate a bash script (a 
 
 Ah, you might say, see, you just need to explicitly tell Claude _not_ to do that. Yes! But that is my point: I only recognise this as an anti-pattern because of the *taste* that has been developed over a whole career. If we were to erase software engineers from the gene pool, who would be left to define these behaviours away?
 
-### The Case Against
+## The Case Against
 
 Is it so far-fetched to believe that LLMs will not simply imbibe the collective knowledge of the software industry, and be able to apply the same judgements as experienced software engineers?
 

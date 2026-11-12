@@ -1,7 +1,6 @@
 ---
-title:  "Linuxkit on AWS, with Terraform"
+title: "Linuxkit on AWS, with Terraform"
 date:   2017-08-31 10:00:20 +0000
-layout: post
 image:  '/images/terraform.png'
 description: "A look at Linuxkit, a new project from Docker, and how to run it on AWS with Terraform"
 tags: [Linux, AWS, Docker, Terraform]

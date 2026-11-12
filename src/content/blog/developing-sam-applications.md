@@ -1,7 +1,6 @@
 ---
-title:  "Developing Applications With AWS SAM"
+title: "Developing Applications With AWS SAM"
 date:   2018-10-25 10:00:20 +0000
-layout: post
 image:  '/images/applications-sam.webp'
 description: "So you’ve decided there may be something to this Serverless malarkey, after all..."
 tags: [AWS, Serverless]

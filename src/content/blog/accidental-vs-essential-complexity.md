@@ -1,6 +1,5 @@
 ---
-layout: post
-title:  "Accidental vs Essential Complexity"
+title: "Accidental vs Essential Complexity"
 date:   2024-01-14 10:00:20 +0000
 image:  '/images/Frederick_Brooks.jpeg'
 description: "What can a paper from 1987 teach us about building software today?"
@@ -26,7 +25,7 @@ Well, the werewolf in this tale is **Complexity**, and the eponymous silver bull
 Developers, by-and-large, do not set out to build complicated systems. Yet, like the universe tending towards entropy, 
 they have a knack of ending up that way. Can we learn anything from Brooks' paper to help avoid this?
 
-### Complexity
+## Complexity
 
 Software systems are complex entities. Perhaps, according to Brooks, the most complicated human constructs ever conceived. 
 It is this complexity which is the root of a lot of problems associated with the development and delivery of software.
@@ -37,7 +36,7 @@ ways to attack that complexity.
 
 Brooks identifies two types of complexity: **Essential** and **Accidental**.
 
-### Accidental vs Essential Complexity
+## Accidental vs Essential Complexity
 
 The idea of accident vs essence was something first articulated by Aristotle (no less!). The _essential_ properties 
 of an object are those which are necessary, that make the object what it fundamentally _is_. The _accidental_ 
@@ -52,7 +51,7 @@ But how does this relate to software? Well, quite neatly in fact.
 
 If we consider a piece of software in all of its constituent parts, we can envisage it as a layer cake:
 
-![Essence vs Accident](/images/essence-accident-layer-cake.png){:width="80%" }
+![Essence vs Accident](/images/essence-accident-layer-cake.png)
 
 The Essential Complexity, in modern parlance, could be considered as the **Business Logic**. The part of the software 
 that carries out the particular set of actions that...does the business. The part which differentiates _this_ piece 
@@ -65,7 +64,7 @@ Windows machine. It would still be doing the same thing, but most of those lower
 
 But what can we do with this knowledge? How do we _attack_ (Brooks' term) these different types of complexity?
 
-### Attacks on Essential Complexity
+## Attacks on Essential Complexity
 
 Naturally the essential complexity of a system is the hardest one to tame. In fact the whole thrust of Brooks' paper is 
 that _this_ is the werewolf which will not be slain.
@@ -87,7 +86,7 @@ As engineering leaders, the above bullet points encapsulate what we should be do
 Essential Complexity. They are wide-ranging bullet points, for sure. But they boil down to: **developing and designing 
 software in such a way that it is easy to understand, and teaching others to do the same.**
 
-### Attacks on Accidental Complexity
+## Attacks on Accidental Complexity
 
 There is better news when it comes to attacks on Accidental Complexity.
 
@@ -107,7 +106,7 @@ Essential Complexity.
 
 Brooks saw this coming, coining a term that we still use today: Buy vs Build
 
-### Buy vs Build
+## Buy vs Build
 
 >The most radical possible solution for constructing software is to not construct it at all
 
@@ -126,7 +125,7 @@ market. The single issue that Brooks cites with this approach is **applicability
 fit my needs? The answer is very rarely _Yes, Totally!_ There will be trade-offs, but the thing being traded is a 
 great deal of development work up-front, and a great deal of complexity going forward.
 
-### Summary
+## Summary
 
 The werewolf of **Essential Complexity** is not about to be slain any time soon. We can do our best to tame it by 
 applying all the things we already know: build software incrementally, in a way that is easy to maintain, and train 

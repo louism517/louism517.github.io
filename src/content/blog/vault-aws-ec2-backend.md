@@ -1,16 +1,16 @@
 ---
-title:  "Vault and the AWS EC2 Auth Backend"
+title: "Vault and the AWS EC2 Auth Backend"
 date:   2016-11-01 10:00:20 +0000
-layout: post
 image:  '/images/vault.jpeg'
 tags: [AWS, Hashicorp]
+description: "In version 0.6.0 of Vault, Hashicorp introduced an AWS EC2 authentication backend."
 ---
 
 In version 0.6.0 of Vault, Hashicorp introduced an AWS EC2 authentication backend. The [docs][vault-docs] provide a wealth of information, but it took me a few readings to discern the forest for the trees. Once I got past sniggering at the liberal use of the word _nonce_ (which has an altogether [different meaning][saville] in my corner of the world) I came to realise what a useful solution it can provide.
 
 The AWS EC2 backend provides the ability to allow authentication only from EC2 instances which meet certain criteria. For example, you can specify only instances that exist in a given account, or that exhibit a specific role. It is possible to then further restrict authorisation according to EC2 tags associated with the instance.
 
-### Authentication
+## Authentication
 
 When an EC2 instance is first launched, an [instance identity document][aws-docs] is generated. This is simply a JSON document that can be retrieved from an endpoint within the metadata service: `http://169.254.169.254/latest/dynamic/instance-identity/document`
 
@@ -28,7 +28,7 @@ This presents some interesting design decisions. You could:
 
 Coupled with restrictive policies and variable token TTLs, there are a range of solutions you could choose. It depends on the use-case and the sensitivity of the data made available to the instance.
 
-### Authorisation
+## Authorisation
 
 Vault ‘login’ happens against a defined ‘role’, which has one or more policies attached to it. Access to the role is restricted to EC2 instances that meet a set of requirements.
 
@@ -45,7 +45,7 @@ A combination, or none, of the above can be set.
 
 Further restrictions can be applied through the application of a role_tag. This takes the form of a tag applied to the EC2 instance. An important point to note is that the existence of a role_tag can only _narrow_ the scope of permissions that are allowed, they cannot be used to grant additional privileges.
 
-### Example
+## Example
 
 With the theory out of the way, let’s run through an example.
 

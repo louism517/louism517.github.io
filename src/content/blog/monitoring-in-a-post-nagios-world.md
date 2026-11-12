@@ -1,7 +1,6 @@
 ---
-title:  "Monitoring In a Post Nagios World"
+title: "Monitoring In a Post Nagios World"
 date:   2018-02-23 10:00:20 +0000
-layout: post
 image:  '/images/nagios.webp'
 description: "Monitoring is changing. It has been a glacial, unheralded change, driven by attitudinal shifts and technological advances..."
 tags: [Observability]

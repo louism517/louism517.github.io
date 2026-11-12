@@ -1,7 +1,6 @@
 ---
-title:  "Stubbing the Ruby AWS SDK, or Why Testing Rocks"
+title: "Stubbing the Ruby AWS SDK, or Why Testing Rocks"
 date:   2017-01-10 10:00:20 +0000
-layout: post
 image:  '/images/testing-rocks.webp'
 tags: [Ruby, Programming]
 description: "An article about my conversion from testing Luddite to testing evangelist"

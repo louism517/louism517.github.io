@@ -1,7 +1,6 @@
 ---
-title:  "Custom AWS Config Rules"
+title: "Custom AWS Config Rules"
 date:   2019-06-13 10:00:20 +0000
-layout: post
 image:  '/images/config-rules.webp'
 description: "All organisations, regardless of size, will have some sort of Policy. This post explains how to enforce that Policy using AWS Config..."
 tags: [AWS]
