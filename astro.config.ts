@@ -11,7 +11,13 @@ export default defineConfig({
   // GitHub Pages serves at /slug, and about/index.astro builds to /about/.
   build: { format: 'preserve' },
   trailingSlash: 'ignore',
-  integrations: [sitemap({ filter: (page) => !page.endsWith('/404') })],
+  integrations: [
+    sitemap({
+      filter: (page) => !page.endsWith('/404'),
+      // Directory pages (about, tags) are served with a trailing slash; posts without.
+      serialize: (item) => ({ ...item, url: item.url.replace(/\/(about|tags(\/[^/]+)?)$/, '/$1/') }),
+    }),
+  ],
   markdown: {
     shikiConfig: {
       themes: { light: shikiLight, dark: shikiDark },

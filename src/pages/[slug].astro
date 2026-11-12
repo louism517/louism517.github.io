@@ -1,0 +1,72 @@
+---
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Toc from '../components/Toc.astro';
+import CodeCopy from '../components/CodeCopy.astro';
+import { formatDate, getPosts, postUrl, readingTime, tagUrl, type Post } from '../lib/posts';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post, i) => ({
+    params: { slug: post.id },
+    props: { post, newer: posts[i - 1], older: posts[i + 1] },
+  }));
+}
+
+interface Props {
+  post: Post;
+  newer?: Post;
+  older?: Post;
+}
+
+const { post, newer, older } = Astro.props;
+const { Content, headings } = await render(post);
+const sections = headings.filter((h) => h.depth === 2);
+const firstTag = post.data.tags[0];
+---
+
+<Base
+  title={post.data.title}
+  description={post.data.description}
+  image={post.data.image}
+  article={{ published: post.data.date, tags: post.data.tags }}
+>
+  <article class="post">
+    <a class="back-link mono" href="/#writing"><span aria-hidden="true">←</span> All writing</a>
+    <header class="post__head">
+      <p class="mono meta">
+        <time datetime={post.data.date.toISOString()}>{formatDate(post.data.date)}</time> · {readingTime(post)}
+        {firstTag && <> · <a class="accent" href={tagUrl(firstTag)}>{firstTag}</a></>}
+      </p>
+      <h1>{post.data.title}</h1>
+      <p class="standfirst">{post.data.description}</p>
+    </header>
+
+    <div class={sections.length >= 2 ? 'post__body' : 'post__body post__body--no-toc'}>
+      {sections.length >= 2 && <Toc headings={sections} />}
+      <div class="prose">
+        <Content />
+      </div>
+    </div>
+
+    {
+      (older || newer) && (
+        <nav class="post-nav" aria-label="More posts">
+          {older && (
+            <a class="card post-nav__link" href={postUrl(older)} rel="prev">
+              <span class="mono muted"><span aria-hidden="true">←</span> Older</span>
+              <span class="post-nav__title">{older.data.title}</span>
+            </a>
+          )}
+          {newer && (
+            <a class="card post-nav__link post-nav__link--newer" href={postUrl(newer)} rel="next">
+              <span class="mono muted">Newer <span aria-hidden="true">→</span></span>
+              <span class="post-nav__title">{newer.data.title}</span>
+            </a>
+          )}
+        </nav>
+      )
+    }
+  </article>
+  <CodeCopy />
+</Base>

@@ -21,9 +21,11 @@ function walk(parent: Parent) {
   });
 }
 
+// Shiki's codeToHast sets `class` as a string, not hast's `className` array.
 function isShiki(pre: Element): boolean {
-  const cls = pre.properties.className;
-  return Array.isArray(cls) && cls.includes('astro-code');
+  const cls = pre.properties.className ?? pre.properties.class;
+  const list = Array.isArray(cls) ? cls.map(String) : String(cls ?? '').split(/\s+/);
+  return list.includes('astro-code');
 }
 
 function wrap(pre: Element): Element {
@@ -38,7 +40,7 @@ function wrap(pre: Element): Element {
       {
         type: 'element',
         tagName: 'button',
-        properties: { type: 'button', className: ['code-copy'], ariaLabel: `Copy ${label} code` },
+        properties: { type: 'button', className: ['code-copy'], ariaLive: 'polite' },
         children: [{ type: 'text', value: 'copy' }],
       },
     ],

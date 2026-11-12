@@ -1,0 +1,15 @@
+<script>
+  for (const button of document.querySelectorAll<HTMLButtonElement>('.code-copy')) {
+    button.addEventListener('click', async () => {
+      const code = button.closest('.code-block')?.querySelector('pre code');
+      if (!code?.textContent) return;
+      try {
+        await navigator.clipboard.writeText(code.textContent);
+        button.textContent = 'copied';
+      } catch {
+        button.textContent = 'failed';
+      }
+      setTimeout(() => (button.textContent = 'copy'), 2000);
+    });
+  }
+</script>

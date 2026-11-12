@@ -1,9 +1,3 @@
----
-layout: page
-title: About
-permalink: /about/
----
-
 Hello!
 
 My name is Louis and I am a long-time tech enthusiast and software engineer. 

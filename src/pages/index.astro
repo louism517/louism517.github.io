@@ -1,3 +1,51 @@
 ---
+import Base from '../layouts/Base.astro';
+import PostList from '../components/PostList.astro';
+import { formatDate, getPosts, postUrl, readingTime } from '../lib/posts';
+import { site } from '../site.config';
+
+const posts = await getPosts();
+const latest = posts[0];
+const years = posts.map((p) => p.data.date.getUTCFullYear());
+const span = years.length ? `${Math.min(...years)} to ${Math.max(...years)}` : '';
 ---
-<p>Migration in progress.</p>
+
+<Base>
+  <section class="hero" aria-labelledby="hero-title">
+    <p class="kicker mono">{site.home.kicker}</p>
+    <h1 id="hero-title">{site.home.headline}<span class="cursor" aria-hidden="true"></span></h1>
+    <p class="hero__intro">{site.home.intro}</p>
+  </section>
+
+  {
+    latest && (
+      <a class="card latest" href={postUrl(latest)}>
+        <p class="mono meta">
+          <span class="accent">latest</span> · <time datetime={latest.data.date.toISOString()}>{formatDate(latest.data.date)}</time> ·{' '}
+          {readingTime(latest)}
+        </p>
+        <h2 class="latest__title">{latest.data.title}</h2>
+        <p class="latest__desc">{latest.data.description}</p>
+        <span class="latest__more">
+          Read the post <span aria-hidden="true">→</span>
+        </span>
+      </a>
+    )
+  }
+
+  <section id="writing" class="writing" aria-labelledby="writing-title">
+    <div class="section-head">
+      <h2 id="writing-title">Writing</h2>
+      <p class="mono muted">{posts.length} posts · {span}</p>
+    </div>
+    <PostList posts={posts} />
+  </section>
+
+  <section class="about-teaser" aria-labelledby="about-title">
+    <h2 id="about-title">About</h2>
+    <div>
+      <p>{site.home.aboutTeaser}</p>
+      <a class="arrow-link" href="/about/">More about me <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+</Base>

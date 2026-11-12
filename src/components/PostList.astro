@@ -1,0 +1,27 @@
+---
+import { formatDayMonth, postUrl, type Post } from '../lib/posts';
+
+interface Props {
+  posts: Post[];
+}
+
+const { posts } = Astro.props;
+const year = (p: Post) => p.data.date.getUTCFullYear();
+---
+
+<ol class="post-list">
+  {
+    posts.map((post, i) => (
+      <li class="post-row">
+        <span class="post-row__year mono">{i === 0 || year(posts[i - 1]!) !== year(post) ? year(post) : ''}</span>
+        <a class="post-row__title" href={postUrl(post)}>
+          {post.data.title}
+        </a>
+        <span class="post-row__tag mono">{post.data.tags[0]}</span>
+        <time class="post-row__date mono" datetime={post.data.date.toISOString()}>
+          {formatDayMonth(post.data.date)}
+        </time>
+      </li>
+    ))
+  }
+</ol>
