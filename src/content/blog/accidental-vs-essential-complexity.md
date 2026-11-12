@@ -8,10 +8,8 @@ tags: [Leadership, Software Engineering]
 
 #### What can a paper from 1987 teach us about delivering software today?
 
-The paper in question is [No Silver Bullet - Essence and Accident in Software Engineering](https://en.wikipedia.
-org/wiki/No_Silver_Bullet), by the late Fred Brooks (pictured). Brooks was a computer scientist and software 
-engineer, best known for his influential book [The Mythical Man Month](https://en.wikipedia.
-org/wiki/The_Mythical_Man-Month).
+The paper in question is [No Silver Bullet - Essence and Accident in Software Engineering](https://en.wikipedia.org/wiki/No_Silver_Bullet), by the late Fred Brooks (pictured). Brooks was a computer scientist and software 
+engineer, best known for his influential book [The Mythical Man Month](https://en.wikipedia.org/wiki/The_Mythical_Man-Month).
 
 It is a fascinating paper! Not only because it predicts many of the ensuing developments in our industry, but also for 
 its wonderfully flowery prose:

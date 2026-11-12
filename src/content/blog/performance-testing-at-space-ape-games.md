@@ -12,5 +12,4 @@ applications are not particularly applicable to mobile games.
 This article describes the approach that we took at Space Ape Games. It is somewhat convoluted, but has ultimately
 been successful in helping us to identify and fix performance issues before they become a problem.
 
-Continue reading on [Space Ape Games' Tech Blog](https://medium.
-com/spaceapetech/performance-testing-at-space-ape-games-eb6045c2b1b2)
+Continue reading on [Space Ape Games' Tech Blog](https://medium.com/spaceapetech/performance-testing-at-space-ape-games-eb6045c2b1b2)
