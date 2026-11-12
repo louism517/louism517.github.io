@@ -615,7 +615,7 @@ main:focus {
 
 .post__body--no-toc {
   grid-template-columns: minmax(0, 640px);
-  justify-content: end;
+  justify-content: start;
 }
 
 .toc {
