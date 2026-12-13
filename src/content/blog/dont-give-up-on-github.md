@@ -1,7 +1,7 @@
 ---
 title: "Don't Give Up on GitHub"
 date: 2026-12-12 00:00:00 +0000
-description: "What do GitHub, Cursor, OpenAI and Anthropic do when a whole fleet of coding agents pushes to the same repository?"
+description: "How coding agents are changing the way we use Git, and what GitHub is doing about it."
 tags: [Git, Software Engineering]
 image: '/images/branch-updates.png'
 ---
@@ -14,7 +14,7 @@ The pattern of those pushes has changed too: they are more concentrated in singl
 
 The whole thing culminated with an embarrassingly long GitHub outage in August 2026. GitHub [freely admitted](https://www.theregister.com/devops/2026/08/21/we-let-you-down-github-pledges-to-scale-up-before-developers-give-up/5291031) they just were not prepared for the load, and promised to do better. Since then, they have released a trilogy of articles detailing [Project Rubicon](https://github.blog/engineering/architecture-optimization/the-bridge-to-agent-scale-git-infrastructure/), their attempt at fixing things.
 
-But what do you do if you're a frontier lab with access to the most advanced intelligence known to man? Why, you build your own of course.
+But the frontier labs, those ravenous standard-bearers of our industry, were not appeased. And what do you do when you have access to the most advanced intelligence known to man? Why, you build your own of course.
 
 In fact, it seems you can't be taken seriously these days unless you've written your own version of GitHub. Cursor, OpenAI, Anthropic (to name but a few) have all released long-form articles detailing their own approaches. What's interesting is that they all attempt to solve the problem in slightly different ways.
 
