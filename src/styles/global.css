@@ -14,6 +14,7 @@
   --font-mono: 'JetBrains Mono Variable', ui-monospace, SFMono-Regular, Menlo, monospace;
   --radius: 10px;
   --gutter: 28px;
+  --reading-width: 880px;
   --tap: 44px;
 
   color-scheme: light;
@@ -157,7 +158,7 @@ main:focus {
 /* Layout */
 
 .container {
-  max-width: 920px;
+  max-width: 1200px;
   margin: 0 auto;
   padding: 0 var(--gutter);
 }
@@ -374,7 +375,7 @@ main:focus {
 }
 
 .page > .prose {
-  max-width: 640px;
+  max-width: var(--reading-width);
 }
 
 .page > .kicker {
@@ -607,14 +608,14 @@ main:focus {
 
 .post__body {
   display: grid;
-  grid-template-columns: 180px minmax(0, 640px);
+  grid-template-columns: 180px minmax(0, var(--reading-width));
   justify-content: space-between;
   gap: 48px;
   padding-top: 48px;
 }
 
 .post__body--no-toc {
-  grid-template-columns: minmax(0, 640px);
+  grid-template-columns: minmax(0, var(--reading-width));
   justify-content: start;
 }
 

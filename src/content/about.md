@@ -1,11 +1,7 @@
-Hello!
+Greetings, and thanks for stumbling upon my corner of the internet.
 
-My name is Louis and I am a long-time tech enthusiast and software engineer. 
+I am a 20-something year veteran of the tech industry with the good fortune to have ended up in the mobile gaming space.
 
-For the last 10 years I have been a proud member of the team at [Space Ape Games](https://spaceapegames.com/), where we have built some of the most successful [mobile games](https://www.chromevalleycustoms.com/) in the [world](https://beatstar.com/)!
+I ply my trade at the illustrious [Supercell](https://supercell.com/), where I help build tools and services that enable our Game Teams to operate some of the most successful mobile games in the world.
 
-By trade I am an SRE/DevOps engineer. I have a passion for building and maintaining highly available, scalable and secure systems. I am a big fan of automation, and I _love_ to build tools that make life easier. 
-
-These days I find myself as an Engineering Manager, a role where I _attempt_ to solve the elegant puzzle of building and maintaining high-performing teams. I am a big believer in servant leadership, and strive to create an environment in which people can do their best work.  
-
-I am very much hands-on, and still love to get my hands dirty with code and infrastructure. Thanks for reading!
+My particular skillset could be described as Anything Backend. I'm passionate about solving the intricate problems thrown up by distributed systems, and the elegant puzzles of building and maintaining high-performing teams.
