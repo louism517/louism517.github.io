@@ -1,6 +1,9 @@
-_site
-.sass-cache
-.jekyll-metadata
-.jekyll-cache
+node_modules
+dist
+.astro
 .idea/*
 .DS_Store
+# Jekyll leftovers in old checkouts
+_site
+.jekyll-cache
+.sass-cache

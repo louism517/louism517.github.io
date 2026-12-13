@@ -1,0 +1,11 @@
+---
+import { site } from '../site.config';
+---
+
+<footer class="site-footer">
+  <p>© {new Date().getFullYear()} {site.author}</p>
+  <ul class="mono">
+    <li><a href={site.social.github}>GitHub</a></li>
+    <li><a href={site.social.linkedin}>LinkedIn</a></li>
+  </ul>
+</footer>

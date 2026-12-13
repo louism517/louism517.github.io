@@ -1,0 +1,38 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostList from '../../components/PostList.astro';
+import { allTags, getPosts, tagUrl } from '../../lib/posts';
+
+const tags = allTags(await getPosts());
+---
+
+<Base title="Tags" description="Posts by Louis McCormack grouped by topic.">
+  <div class="page">
+    <h1>Tags</h1>
+    <ul class="tag-cloud mono">
+      {
+        [...tags].map(([tag, posts]) => (
+          <li>
+            <a href={tagUrl(tag)}>
+              {tag} <span class="muted">{posts.length}</span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+    {
+      [...tags].map(([tag, posts]) => (
+        // The id keeps old Jekyll anchors such as /tags/#Software+Engineering working.
+        <section class="tag-section" id={encodeURIComponent(tag).replace(/%20/g, '+')}>
+          <div class="section-head">
+            <h2>
+              <a href={tagUrl(tag)}>{tag}</a>
+            </h2>
+            <p class="mono muted">{posts.length} {posts.length === 1 ? 'post' : 'posts'}</p>
+          </div>
+          <PostList posts={posts} />
+        </section>
+      ))
+    }
+  </div>
+</Base>
